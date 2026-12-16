@@ -1,12 +1,14 @@
 # GitGT — Lightweight Git GUI
 
+### 本项目 GitGT 是独立开发的开源 Git 图形客户端，**与 Atlassian 公司以及 SourceTree 软件不存在任何从属、合作、授权、背书或赞助关系**。SourceTree 是 Atlassian 的注册商标，本文中提及 SourceTree 仅为指示性描述，用于提示说明，不构成商标许可、关联暗示。本项目代码及程序仅供学习、研究与参考使用，不保证完全无缺陷；使用者自行承担使用本软件带来的全部风险。如因本项目内容涉及相关权利争议，请及时联系仓库作者，将配合核查并酌情处理。
+### GitGT is an independently developed open-source Git graphical client. It has no affiliation, partnership, license, endorsement or sponsorship relationship with Atlassian or the SourceTree software. SourceTree is a registered trademark of Atlassian. References to SourceTree herein are for descriptive indication only and do not constitute trademark licensing or imply any association. The source code and binaries of this project are for learning, research and reference purposes only. No warranty is provided that the software is defect-free. Users assume all risks arising from the use of this software. If any rights dispute arises concerning this project, please contact the repository maintainer promptly. We will cooperate with the verification and take appropriate action.
+
+## A great SourceTree alternative. It covers 99% of the features and comes with innovative extras, while using less than one-fifth of the memory. 
+## SourceTree 替代版 非常好用 覆盖 99% 的功能且有创新功能 内存占用只有不到五分之一
 
 ## [GitGT Repo https://github.com/biugle/gitgt](https://github.com/biugle/gitgt)
 
 ## [GitGT Download http://gitgt.biugle.cn/](http://gitgt.biugle.cn/)
-
-> This project is **not affiliated with, endorsed by, or sponsored by Atlassian / SourceTree**.
-> SourceTree is a trademark of Atlassian. GitGT is an independent third-party alternative.
 
 [SourceTree https://www.sourcetreeapp.com/](https://www.sourcetreeapp.com/) is a great Git GUI that I have used for years. The main drawback is its high memory usage. With AI assistance, I built this Rust-based Git GUI.
 
@@ -23,7 +25,6 @@
 ---
 
 # GitGT — 轻量 Git 图形客户端
-> 本项目与 Atlassian、SourceTree 无关联，未获得官方认可或赞助。SourceTree 是 Atlassian 的注册商标，GitGT 为独立第三方工具。
 
 [SourceTree https://www.sourcetreeapp.com/](https://www.sourcetreeapp.com/) 是我使用多年的优秀 Git GUI，痛点是内存占用较高。借助 AI 辅助，我独立开发了 Rust 实现的 Git 图形客户端 GitGT。
 
