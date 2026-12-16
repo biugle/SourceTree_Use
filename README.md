@@ -6,9 +6,9 @@
 ## [GitGT Download http://gitgt.biugle.cn/](http://gitgt.biugle.cn/)
 
 > This project is **not affiliated with, endorsed by, or sponsored by Atlassian / SourceTree**.
-> [SourceTree https://www.sourcetreeapp.com/](https://www.sourcetreeapp.com/) is a trademark of Atlassian. GitGT is an independent third-party alternative.
+> SourceTree is a trademark of Atlassian. GitGT is an independent third-party alternative.
 
-SourceTree is a great Git GUI that I have used for years. The main drawback is its high memory usage. With AI assistance, I built this Rust-based Git GUI.
+[SourceTree https://www.sourcetreeapp.com/](https://www.sourcetreeapp.com/) is a great Git GUI that I have used for years. The main drawback is its high memory usage. With AI assistance, I built this Rust-based Git GUI.
 
 ## Highlights
 - Covers ~99% of common SourceTree workflows
