@@ -6,7 +6,7 @@
 ## [GitGT Download http://gitgt.biugle.cn/](http://gitgt.biugle.cn/)
 
 > This project is **not affiliated with, endorsed by, or sponsored by Atlassian / SourceTree**.
-> SourceTree is a trademark of Atlassian. GitGT is an independent third-party alternative.
+> [SourceTree https://www.sourcetreeapp.com/](https://www.sourcetreeapp.com/) is a trademark of Atlassian. GitGT is an independent third-party alternative.
 
 SourceTree is a great Git GUI that I have used for years. The main drawback is its high memory usage. With AI assistance, I built this Rust-based Git GUI.
 
@@ -25,7 +25,7 @@ SourceTree is a great Git GUI that I have used for years. The main drawback is i
 # GitGT — 轻量 Git 图形客户端
 > 本项目与 Atlassian、SourceTree 无关联，未获得官方认可或赞助。SourceTree 是 Atlassian 的注册商标，GitGT 为独立第三方工具。
 
-SourceTree 是我使用多年的优秀 Git GUI，痛点是内存占用较高。借助 AI 辅助，我独立开发了 Rust 实现的 Git 图形客户端 GitGT。
+[SourceTree https://www.sourcetreeapp.com/](https://www.sourcetreeapp.com/) 是我使用多年的优秀 Git GUI，痛点是内存占用较高。借助 AI 辅助，我独立开发了 Rust 实现的 Git 图形客户端 GitGT。
 
 ## 特性
 - 覆盖日常 99% 的 SourceTree 使用场景
